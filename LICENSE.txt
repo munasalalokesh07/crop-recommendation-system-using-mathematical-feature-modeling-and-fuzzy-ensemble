@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2025 A. Amarnath Shanker, V. Ram Manohar Reddy
+Copyright (c) 2025 m. lokesh, V. Ram Manohar Reddy
 Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology
 Tamil Nadu, India
 
