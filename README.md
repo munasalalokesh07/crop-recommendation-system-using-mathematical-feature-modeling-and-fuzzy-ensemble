@@ -71,7 +71,7 @@ agrosense-crop-recommendation/
 | Name | Role | Email |
 |---|---|---|
 | Mr. S Jayashree | Project Guide | jayahema9804@gmail.com |
-| A. Amarnath Shanker | Developer | vtu22284@veltech.edu.in |
+| m . lokesh | Developer | vtu23081@veltech.edu.in |
 | V. Ram Manohar Reddy | Developer | vtu22396@veltech.edu.in |
 
 **Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology**  
